@@ -1,0 +1,14 @@
+template:
+  id: post-instagram-v1
+  name: Post para Instagram
+  version: 1.0
+  sections:
+    - id: texto_impacto
+      title: "Texto Principal (Legenda)"
+      instruction: "Crie um texto curto, direto e impactante sobre o tema."
+    - id: emojis
+      title: "Sugestão de Emojis"
+      instruction: "Liste 3-5 emojis relevantes (ex: ✝️, 🙏, 📖)."
+    - id: hashtags
+      title: "Sugestão de Hashtags"
+      instruction: "Liste 5-10 hashtags para aumentar o alcance (ex: #teologia #fé #estudobiblico)."

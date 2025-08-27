@@ -1,0 +1,15 @@
+template:
+  id: serie-devocional-v1
+  name: Série de Devocionais
+  version: 1.0
+  # Esta estrutura seria repetida para o número de dias solicitado.
+  sections:
+    - id: devocional_dia
+      title: "Devocional - Dia {{numero_dia}} ({{dia_da_semana}})"
+      sections:
+        - id: versiculo
+          title: "Versículo do Dia"
+        - id: meditacao
+          title: "Meditação"
+        - id: oracao
+          title: "Oração Sugerida"

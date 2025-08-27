@@ -1,0 +1,23 @@
+template:
+  id: esboco-sermao-v1
+  name: Esboço de Sermão
+  version: 1.0
+  sections:
+    - id: tema
+      title: "Tema Principal"
+      instruction: "Defina o tema central da mensagem."
+    - id: texto_base
+      title: "Texto Bíblico de Base"
+      instruction: "Qual a principal passagem que fundamentará a mensagem?"
+    - id: introducao
+      title: "Introdução"
+      instruction: "Como você irá capturar a atenção dos ouvintes e apresentar o tema?"
+    - id: desenvolvimento
+      title: "Pontos de Desenvolvimento"
+      instruction: "Liste os pontos principais (1, 2, 3...) que irão estruturar a mensagem."
+    - id: aplicacao
+      title: "Aplicações Práticas"
+      instruction: "Quais são as implicações práticas e os desafios para a vida dos ouvintes?"
+    - id: conclusao
+      title: "Conclusão"
+      instruction: "Como você irá resumir os pontos e encerrar a mensagem?"

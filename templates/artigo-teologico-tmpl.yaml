@@ -1,0 +1,20 @@
+template:
+  id: artigo-teologico-v1
+  name: Artigo Teológico
+  version: 1.0
+  sections:
+    - id: titulo
+      title: "Título do Artigo"
+    - id: introducao
+      title: "Introdução"
+      instruction: "Apresente o tema e a tese do artigo."
+    - id: desenvolvimento
+      title: "Desenvolvimento dos Argumentos"
+      instruction: "Estruture os argumentos principais em seções lógicas."
+    - id: evidencias
+      title: "Evidências Bíblicas e Teológicas"
+      instruction: "Cite as fontes primárias e secundárias que suportam seus argumentos."
+    - id: aplicacao
+      title: "Aplicação Prática"
+    - id: conclusao
+      title: "Conclusão"
